@@ -18,4 +18,4 @@ Depois de salvar e enviar para o GitHub (`git push`), a Vercel publica a nova ve
 
 - `index.html`: o cardápio digital
 - `img/`: fotos de referência (Unsplash, uso comercial livre). Troque pelas fotos dos seus pratos mantendo o mesmo nome de arquivo.
-- `impressao/`: cardápio A4 para a gráfica (PDF com 3 páginas) e uma imagem PNG de cada página. Essa pasta não vai para o site.
+- `impressao/`: cardápio A4 para a gráfica (PDF com 3 páginas), uma imagem PNG de cada página, o QR code do site e o display de mesa com o QR (4 por folha A4). Essa pasta não vai para o site.
