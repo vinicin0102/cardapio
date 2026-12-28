@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pitz Burguer · Cardápio</title>
+<meta name="claude:search" content="Cardápio digital da Pitz Burguer para abrir no celular pelo QR code. Mostra lanches com preço por tipo de bife, hot dog, jantinha, macarrão na chapa, porções, sucos e bebidas. Visual escuro com amarelo, fotos de referência e categorias no topo. Também chamado de menu online ou cardápio QR.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0D0C0B;--card:#171513;--line:#2A2622;--ink:#F5EEE2;--mute:#A89F92;--soft:#CFC6B8;--y:#FFC21A}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--y);text-decoration:none}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.04em;margin:0;line-height:1}
+.wrap{max-width:620px;margin:0 auto}
+header{position:relative;height:340px;overflow:hidden}
+header img{position:absolute;top:-6px;left:50%;transform:translateX(-50%);width:340px;height:340px;object-fit:cover;mix-blend-mode:lighten}
+.brand{position:absolute;inset:auto 0 0 0;padding:0 20px 18px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.brand h1{font-size:clamp(28px,9vw,44px);color:var(--y);white-space:nowrap}
+.brand small{display:block;font-size:11px;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:var(--soft);margin-top:6px}
+.call{display:flex;align-items:center;gap:6px;background:var(--y);color:var(--bg);font-weight:800;font-size:15px;padding:0 16px;height:44px;border-radius:999px;flex:none}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:8px;overflow-x:auto;padding:10px 16px;scrollbar-width:none}
+nav .wrap::-webkit-scrollbar{display:none}
+nav a{flex:none;display:flex;align-items:center;height:38px;padding:0 15px;border-radius:999px;background:#1F1C19;color:var(--ink);font-size:14px;font-weight:700}
+nav a:focus-visible,button:focus-visible,.call:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+section{padding:28px 16px 6px}
+section h2{font-size:36px}
+.intro{margin:6px 0 12px;font-size:14px;color:var(--soft)}
+.pic{width:100%;height:170px;object-fit:cover;border-radius:18px;display:block;margin-bottom:16px;background:var(--card)}
+.label{margin:16px 0 8px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills button{height:44px;padding:0 15px;border-radius:999px;border:1px solid #3A342E;background:var(--card);color:var(--ink);font:700 14px Inter,sans-serif;cursor:pointer}
+.pills button[aria-pressed=true]{background:var(--y);border-color:var(--y);color:var(--bg)}
+.row{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.row .n{font-size:12px;font-weight:800;color:var(--y);width:20px;flex:none}
+.row .t{flex:1}
+.row .nm{font-weight:700;font-size:15px}
+.row .big{font-family:Anton,Impact,sans-serif;font-size:20px;letter-spacing:.03em;font-weight:400}
+.row .d{font-size:13px;color:var(--mute);margin-top:2px;line-height:1.4}
+.row .p{font-size:17px;font-weight:800;color:var(--y);white-space:nowrap}
+.grid3{display:grid;grid-template-columns:minmax(0,1fr) 76px 76px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}
+.grid3.h{border:0;padding:0 0 6px;font-size:11px;font-weight:800;color:var(--y)}
+.grid3 span:not(:first-child){text-align:right;font-weight:700}
+.note{margin:10px 0 0;font-size:13px;color:var(--mute)}
+.note.y{color:var(--y)}
+.box{margin-top:20px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.box h3{font-size:24px;margin-bottom:10px}
+.adds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px;font-size:14px}
+.adds div{display:flex;justify-content:space-between;gap:8px}
+.adds b{color:var(--y)}
+.banner{position:relative}
+.banner span{position:absolute;left:12px;bottom:28px;background:var(--bg);color:var(--y);font-size:12px;font-weight:800;padding:6px 11px;border-radius:999px;text-transform:uppercase}
+footer{padding:32px 16px 48px;text-align:center}
+footer h2{font-size:28px;color:var(--y)}
+footer p{margin:6px 0 0;font-size:14px;color:var(--soft)}
+@media(min-width:700px){header{height:380px}header img{width:390px;height:390px}.pic{height:220px}}
+</style>
+</head>
+<body>
+<header>
+  <img src="img/hero.jpg" alt="Hambúrguer com bacon, queijo, alface e tomate">
+  <div class="brand wrap">
+    <div><h1>PITZ BURGUER</h1><small>e restaurante</small></div>
+    <a class="call" href="tel:38227647" aria-label="Ligar para 3822-7647"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>3822-7647</a>
+  </div>
+</header>
+
+<nav aria-label="Categorias"><div class="wrap">
+  <a href="#lanches">Lanches</a><a href="#hotdog">Hot dog</a><a href="#jantinha">Jantinha</a><a href="#macarrao">Macarrão</a><a href="#porcoes">Porções</a><a href="#sucos">Sucos</a><a href="#bebidas">Bebidas</a>
+</div></nav>
+
+<main class="wrap">
+  <section id="lanches">
+    <h2>LANCHES</h2>
+    <p class="intro">Todos com pão, batata palha, alface, tomate e milho.</p>
+    <div class="banner"><img id="bifeImg" class="pic" src="img/burger-comum.jpg" alt="Hambúrguer com queijo, alface e tomate"><span id="bifeTag">Bife comum</span></div>
+    <p class="label" id="bifeLbl">Escolha o bife</p>
+    <div class="pills" id="bifes" role="group" aria-labelledby="bifeLbl"></div>
+    <div id="lanchesList" style="margin-top:12px"></div>
+    <p class="note">Lanche partido ao meio: adicional de R$ 2,00.</p>
+    <div class="box"><h3>ADICIONAIS</h3><div class="adds" id="adds"></div></div>
+  </section>
+
+  <section id="hotdog">
+    <img class="pic" src="img/hotdog.jpg" alt="Cachorro-quente com molho, milho e queijo">
+    <h2>HOT DOG</h2>
+    <div id="hotdogs"></div>
+  </section>
+
+  <section id="jantinha">
+    <img class="pic" src="img/jantinha.jpg" alt="Prato com arroz, farofa e carne picada, com mãos segurando garfo e faca" style="object-position:center 60%">
+    <h2>JANTINHA</h2>
+    <p class="intro">Arroz, farofa, vinagrete, salpicão e batata frita. Média: 100 g · Grande: 140 g de carne picada.</p>
+    <div class="grid3 h"><span></span><span>MÉDIA</span><span>GRANDE</span></div>
+    <div id="jantinhas"></div>
+    <p class="note y">Troque o vinagrete por feijão de caldo ou adicione feijão por R$ 3,00.</p>
+  </section>
+
+  <section id="macarrao">
+    <img class="pic" src="img/macarrao.jpg" alt="Espaguete salteado na frigideira com tomate e ervas">
+    <h2>MACARRÃO NA CHAPA</h2>
+    <p class="intro">Espaguete, tomate, cebola, pimentão, milho, cebolinha e mussarela.</p>
+    <div class="grid3 h"><span></span><span>PEQUENO</span><span>GRANDE</span></div>
+    <div id="macarroes"></div>
+    <p class="note">Não dividimos: os pratos são individuais.</p>
+  </section>
+
+  <section id="porcoes">
+    <img class="pic" src="img/porcao.jpg" alt="Carne fatiada com batata frita em prato branco">
+    <h2>PORÇÕES</h2>
+    <div id="porcoesList"></div>
+    <p class="note">Acompanham molho caseiro. Cebola é opcional. Meia porção: 70% do valor.</p>
+  </section>
+
+  <section id="sucos">
+    <img class="pic" src="img/suco.jpg" alt="Copo de suco de laranja com rodela de laranja e canudo">
+    <h2>SUCOS <span style="font-size:22px;color:var(--y)">400 ML</span></h2>
+    <p class="label" id="baseLbl">Batido com</p>
+    <div class="pills" id="bases" role="group" aria-labelledby="baseLbl"></div>
+    <div id="sucosList" style="margin-top:10px"></div>
+    <p class="note y">Sucos misturados: adicional de R$ 2,00.</p>
+  </section>
+
+  <section id="bebidas">
+    <img class="pic" src="img/refri.jpg" alt="Copo de refrigerante com gelo e limão">
+    <h2>BEBIDAS</h2>
+    <div id="bebidasList"></div>
+  </section>
+</main>
+
+<footer>
+  <h2>PITZ BURGUER</h2>
+  <p>Agradecemos a preferência! · Pedidos: 3822-7647</p>
+</footer>
+
+<script>
+{
+  // ===== PREÇOS: edite aqui =====
+  const BIFES = [
+    { nome: 'Comum', img: 'img/burger-comum.jpg', alt: 'Hambúrguer com queijo, alface e tomate' },
+    { nome: 'Frango ou lombo', img: 'img/burger-frango.jpg', alt: 'Sanduíche de frango desfiado com molho' },
+    { nome: 'Picanha', img: 'img/picanha.jpg', alt: 'Picanha grelhada fatiada sobre tábua' },
+    { nome: 'Artesanal 140 g', img: 'img/burger-artesanal.jpg', alt: 'Hambúrguer artesanal duplo com queijo derretido' },
+    { nome: 'Filé mignon', img: 'img/burger-mignon.jpg', alt: 'Hambúrguer alto com carnes, queijo e presunto' }
+  ];
+  // preços na ordem dos bifes acima: [comum, frango/lombo, picanha, artesanal, filé mignon]
+  const LANCHES = [
+    ['01', 'HAMBÚRGUER', 'Bife', [19, 27, 28, 30, 32]],
+    ['02', 'X BURGUER', 'Bife e queijo', [24, 31, 32, 34, 36]],
+    ['03', 'X BACON BURGUER', 'Bife, queijo e bacon', [30, 36, 37, 39, 41]],
+    ['04', 'X EGG BURGUER', 'Bife, queijo e ovo', [27, 33, 34, 36, 38]],
+    ['05', 'EGG BURGUER', 'Bife e ovo', [22, 29, 30, 32, 34]],
+    ['06', 'EGG BACON BURGUER', 'Bife, ovo e bacon', [28, 34, 35, 37, 39]],
+    ['07', 'BACON BURGUER', 'Bife e bacon', [26, 32, 33, 35, 37]],
+    ['08', 'X EGG BACON BURGUER', 'Bife, queijo, ovo e bacon', [32, 38, 39, 41, 43]],
+    ['09', 'X TUDO', 'Bife, queijo, ovo, bacon, presunto e ervilha', [35, 41, 42, 44, 46]]
+  ];
+  const ADICIONAIS = [['Bife comum', 4], ['Ovo', 4], ['Presunto', 4], ['Maionese da casa', 4], ['Banana / abacaxi', 5], ['Mussarela', 7], ['Cheddar cremoso', 7], ['Bacon', 9], ['Frango desfiado', 9], ['Filé de lombo', 9], ['Bife artesanal', 14], ['Filé mignon', 19]];
+  const HOTDOGS = [['Hot dog simples', 'Pão, duas salsichas e molho quente', 16], ['Hot dog especial', 'Pão, duas salsichas, molho quente, ervilha, milho e parmesão ralado', 20]];
+  const JANTINHAS = [['Boi', 35, 43], ['Frango', 32, 38], ['Porco', 32, 38], ['Coração', 33, 39], ['Linguiça', 33, 39]];
+  const MACARROES = [['Bacon', '', 29, 36], ['Frango desfiado', '', 29, 36], ['Calabresa', '', 29, 36], ['Bolonhesa', '', 35, 40], ['Pitz', 'Bacon, frango e calabresa', 35, 40]];
+  const PORCOES = [
+    ['Carne de boi', '500 g de carne, 300 g de batata frita e salada', 85],
+    ['Carne de porco', '500 g de lombo, 300 g de batata frita e salada', 65],
+    ['Carne de frango', '500 g de filé de frango, 300 g de batata frita e salada', 60],
+    ['Calabresa acebolada', '400 g de calabresa, 300 g de batata frita e salada', 60],
+    ['Batata frita 300 g', '', 20],
+    ['Batata frita 500 g', '', 30],
+    ['Batata especial', '500 g de batata frita, cheddar cremoso e bacon em cubos', 45]
+  ];
+  const BASES = ['Água', 'Leite', 'Creme de leite', 'Leite condensado'];
+  const SUCOS = [
+    ['Abacaxi · Açaí · Acerola · Banana · Cacau · Caju · Goiaba · Graviola · Laranja · Limão · Maçã · Mamão · Manga', [11, 12.5, 14, 15]],
+    ['Melão', [12, 12.5, 14, 15]],
+    ['Frutas · Maracujá · Morango', [12, 13.5, 15, 16]],
+    ['Amora · Coco', [13, 14.5, 16, 17]]
+  ];
+  const BEBIDAS = [['Cerveja garrafa', 'a partir de', 13], ['Cerveja latão', 'a partir de', 9], ['Refrigerante 2 litros', '', 16], ['Refrigerante 1 litro', '', 12], ['Refrigerante 600 ml', '', 9], ['Refrigerante lata', '', 7], ['Refrigerante KS', '', 6], ['Água com gás', '', 5], ['Água mineral', '', 4.5]];
+  // ===== fim dos preços =====
+
+  const $ = (id) => document.getElementById(id);
+  const brl = (v) => 'R$ ' + v.toFixed(2).replace('.', ',');
+  const row = (nm, d, p, n, big) => `<div class="row">${n ? `<span class="n">${n}</span>` : ''}<div class="t"><div class="${big ? 'big' : 'nm'}">${nm}</div>${d ? `<div class="d">${d}</div>` : ''}</div><span class="p">${p}</span></div>`;
+  let bife = 0, base = 0;
+
+  const pills = (el, list, cur, pick) => {
+    el.innerHTML = list.map((t, i) => `<button type="button" aria-pressed="${i === cur}" data-i="${i}">${t}</button>`).join('');
+    el.onclick = (e) => { const b = e.target.closest('button'); if (b) pick(+b.dataset.i); };
+  };
+
+  const drawLanches = () => {
+    const b = BIFES[bife];
+    $('bifeImg').src = b.img; $('bifeImg').alt = b.alt;
+    $('bifeTag').textContent = 'Bife: ' + b.nome;
+    pills($('bifes'), BIFES.map((x) => x.nome), bife, (i) => { bife = i; drawLanches(); });
+    $('lanchesList').innerHTML = LANCHES.map(([n, nm, d, p]) => row(nm, d, brl(p[bife]), n, true)).join('');
+  };
+  const drawSucos = () => {
+    pills($('bases'), BASES, base, (i) => { base = i; drawSucos(); });
+    $('sucosList').innerHTML = SUCOS.map(([f, p]) => row(f, '', brl(p[base]))).join('');
+  };
+
+  drawLanches();
+  drawSucos();
+  $('adds').innerHTML = ADICIONAIS.map(([n, v]) => `<div><span>${n}</span><b>${v.toFixed(2).replace('.', ',')}</b></div>`).join('');
+  $('hotdogs').innerHTML = HOTDOGS.map(([n, d, v]) => row(n, d, brl(v))).join('');
+  $('jantinhas').innerHTML = JANTINHAS.map(([n, m, g]) => `<div class="grid3"><span>${n}</span><span>${m.toFixed(2).replace('.', ',')}</span><span>${g.toFixed(2).replace('.', ',')}</span></div>`).join('');
+  $('macarroes').innerHTML = MACARROES.map(([n, s, p, g]) => `<div class="grid3"><span><b style="font-weight:600">${n}</b>${s ? `<br><small style="color:var(--mute)">${s}</small>` : ''}</span><span>${p.toFixed(2).replace('.', ',')}</span><span>${g.toFixed(2).replace('.', ',')}</span></div>`).join('');
+  $('porcoesList').innerHTML = PORCOES.map(([n, d, v]) => row(n, d, brl(v))).join('');
+  $('bebidasList').innerHTML = BEBIDAS.map(([n, note, v]) => row(n + (note ? ` <span style="font-size:12px;color:var(--mute);font-weight:500">${note}</span>` : ''), '', brl(v))).join('');
+}
+</script>
+</body>
+</html>
