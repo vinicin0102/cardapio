@@ -76,8 +76,7 @@ footer p{margin:6px 0 0;font-size:14px;color:var(--soft)}
 <main class="wrap">
   <section id="lanches">
     <h2>LANCHES</h2>
-    <p class="intro">Todos com pão, batata palha, alface, tomate e milho.</p>
-    <div class="banner"><img id="bifeImg" class="pic" src="img/burger-comum.jpg" alt="Hambúrguer com queijo, alface e tomate"><span id="bifeTag">Bife comum</span></div>
+    <div class="banner" style="margin-top:14px"><img id="bifeImg" class="pic" src="img/burger-comum.jpg" alt="Hambúrguer com queijo, alface e tomate"><span id="bifeTag">Bife comum</span></div>
     <p class="label" id="bifeLbl">Escolha o bife</p>
     <div class="pills" id="bifes" role="group" aria-labelledby="bifeLbl"></div>
     <div id="lanchesList" style="margin-top:12px"></div>
@@ -149,15 +148,15 @@ footer p{margin:6px 0 0;font-size:14px;color:var(--soft)}
   ];
   // preços na ordem dos bifes acima: [comum, frango/lombo, picanha, artesanal, filé mignon]
   const LANCHES = [
-    ['01', 'HAMBÚRGUER', 'Bife', [19, 27, 28, 30, 32]],
-    ['02', 'X BURGUER', 'Bife e queijo', [24, 31, 32, 34, 36]],
-    ['03', 'X BACON BURGUER', 'Bife, queijo e bacon', [30, 36, 37, 39, 41]],
-    ['04', 'X EGG BURGUER', 'Bife, queijo e ovo', [27, 33, 34, 36, 38]],
-    ['05', 'EGG BURGUER', 'Bife e ovo', [22, 29, 30, 32, 34]],
-    ['06', 'EGG BACON BURGUER', 'Bife, ovo e bacon', [28, 34, 35, 37, 39]],
-    ['07', 'BACON BURGUER', 'Bife e bacon', [26, 32, 33, 35, 37]],
-    ['08', 'X EGG BACON BURGUER', 'Bife, queijo, ovo e bacon', [32, 38, 39, 41, 43]],
-    ['09', 'X TUDO', 'Bife, queijo, ovo, bacon, presunto e ervilha', [35, 41, 42, 44, 46]]
+    ['01', 'HAMBÚRGUER', 'Pão, bife, alface, tomate, milho e batata palha', [19, 27, 28, 30, 32]],
+    ['02', 'X BURGUER', 'Pão, bife, queijo, alface, tomate, milho e batata palha', [24, 31, 32, 34, 36]],
+    ['03', 'X BACON BURGUER', 'Pão, bife, queijo, bacon, alface, tomate, milho e batata palha', [30, 36, 37, 39, 41]],
+    ['04', 'X EGG BURGUER', 'Pão, bife, queijo, ovo, alface, tomate, milho e batata palha', [27, 33, 34, 36, 38]],
+    ['05', 'EGG BURGUER', 'Pão, bife, ovo, alface, tomate, milho e batata palha', [22, 29, 30, 32, 34]],
+    ['06', 'EGG BACON BURGUER', 'Pão, bife, ovo, bacon, alface, tomate, milho e batata palha', [28, 34, 35, 37, 39]],
+    ['07', 'BACON BURGUER', 'Pão, bife, bacon, alface, tomate, milho e batata palha', [26, 32, 33, 35, 37]],
+    ['08', 'X EGG BACON BURGUER', 'Pão, bife, queijo, ovo, bacon, alface, tomate, milho e batata palha', [32, 38, 39, 41, 43]],
+    ['09', 'X TUDO', 'Pão, bife, queijo, ovo, bacon, presunto, ervilha, alface, tomate, milho e batata palha', [35, 41, 42, 44, 46]]
   ];
   const ADICIONAIS = [['Bife comum', 4], ['Ovo', 4], ['Presunto', 4], ['Maionese da casa', 4], ['Banana / abacaxi', 5], ['Mussarela', 7], ['Cheddar cremoso', 7], ['Bacon', 9], ['Frango desfiado', 9], ['Filé de lombo', 9], ['Bife artesanal', 14], ['Filé mignon', 19]];
   const HOTDOGS = [['Hot dog simples', 'Pão, duas salsichas e molho quente', 16], ['Hot dog especial', 'Pão, duas salsichas, molho quente, ervilha, milho e parmesão ralado', 20]];
@@ -174,12 +173,12 @@ footer p{margin:6px 0 0;font-size:14px;color:var(--soft)}
   ];
   const BASES = ['Água', 'Leite', 'Creme de leite', 'Leite condensado'];
   const SUCOS = [
-    ['Abacaxi · Açaí · Acerola · Banana · Cacau · Caju · Goiaba · Graviola · Laranja · Limão · Maçã · Mamão · Manga', [11, 12.5, 14, 15]],
-    ['Melão', [12, 12.5, 14, 15]],
-    ['Frutas · Maracujá · Morango', [12, 13.5, 15, 16]],
-    ['Amora · Coco', [13, 14.5, 16, 17]]
+    ['Abacaxi · Açaí · Acerola · Banana · Cacau · Caju · Goiaba · Graviola · Laranja · Limão · Maçã · Mamão · Manga', [12, 13.5, 15, 16]],
+    ['Melão', [13, 13.5, 15, 16]],
+    ['Frutas · Maracujá · Morango', [13, 14.5, 16, 17]],
+    ['Amora · Coco', [14, 15.5, 17, 18]]
   ];
-  const BEBIDAS = [['Cerveja garrafa', 'a partir de', 13], ['Cerveja latão', 'a partir de', 9], ['Refrigerante 2 litros', '', 16], ['Refrigerante 1 litro', '', 12], ['Refrigerante 600 ml', '', 9], ['Refrigerante lata', '', 7], ['Refrigerante KS', '', 6], ['Água com gás', '', 5], ['Água mineral', '', 4.5]];
+  const BEBIDAS = [['Cerveja garrafa', 'a partir de', 13], ['Cerveja latão', 'a partir de', 9], ['Refrigerante 2 litros', '', 18], ['Refrigerante 1 litro', '', 13], ['Refrigerante 600 ml', '', 10], ['Refrigerante lata', '', 8], ['Refrigerante KS', '', 7], ['Refrigerante 200 ml', '', 4], ['Suco lata', '', 8], ['H2O', '', 8], ['Água com gás', '', 5], ['Água mineral', '', 4.5]];
   // ===== fim dos preços =====
 
   const $ = (id) => document.getElementById(id);
