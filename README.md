@@ -7,7 +7,7 @@ Cardápio para abrir no celular pelo QR code. É um site estático (HTML, CSS e 
 Abra `index.html` e procure o bloco `PREÇOS: edite aqui`, no fim do arquivo. Cada item fica numa linha, por exemplo:
 
 ```js
-['01', 'HAMBÚRGUER', 'Pão, bife, alface, tomate, milho e batata palha', [19, 27, 28, 30, 32]],
+['01', 'HAMBÚRGUER', 'Pão, bife, alface, tomate, milho e batata palha', [19, 27, 28, 30, 38]],
 ```
 
 Os cinco números dos lanches seguem a ordem dos bifes: comum, frango ou lombo, picanha, artesanal 140 g, filé mignon.

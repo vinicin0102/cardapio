@@ -40,7 +40,7 @@ section h2{font-size:36px}
 .row .t{flex:1}
 .row .nm{font-weight:700;font-size:15px}
 .row .big{font-family:Anton,Impact,sans-serif;font-size:20px;letter-spacing:.03em;font-weight:400}
-.row .d{font-size:13px;color:var(--mute);margin-top:2px;line-height:1.4}
+.row .d{font-size:13px;color:var(--y);margin-top:2px;line-height:1.4}
 .row .p{font-size:17px;font-weight:800;color:var(--y);white-space:nowrap}
 .grid3{display:grid;grid-template-columns:minmax(0,1fr) 76px 76px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}
 .grid3.h{border:0;padding:0 0 6px;font-size:11px;font-weight:800;color:var(--y)}
@@ -80,7 +80,7 @@ footer p{margin:6px 0 0;font-size:14px;color:var(--soft)}
     <p class="label" id="bifeLbl">Escolha o bife</p>
     <div class="pills" id="bifes" role="group" aria-labelledby="bifeLbl"></div>
     <div id="lanchesList" style="margin-top:12px"></div>
-    <p class="note">Lanche partido ao meio: adicional de R$ 2,00.</p>
+    <p class="note y" style="font-size:15px;font-weight:700">Lanche partido ao meio: adicional de R$ 2,00.</p>
     <div class="box"><h3>ADICIONAIS</h3><div class="adds" id="adds"></div></div>
   </section>
 
@@ -102,17 +102,17 @@ footer p{margin:6px 0 0;font-size:14px;color:var(--soft)}
   <section id="macarrao">
     <img class="pic" src="img/macarrao.jpg" alt="Espaguete salteado na frigideira com tomate e ervas">
     <h2>MACARRÃO NA CHAPA</h2>
-    <p class="intro">Espaguete, tomate, cebola, pimentão, milho, cebolinha e mussarela.</p>
+    <p class="intro" style="color:var(--y)">Espaguete, tomate, cebola, pimentão, milho, cebolinha e mussarela.</p>
     <div class="grid3 h"><span></span><span>PEQUENO</span><span>GRANDE</span></div>
     <div id="macarroes"></div>
-    <p class="note">Não dividimos: os pratos são individuais.</p>
+    <p class="note y">Não dividimos: os pratos são individuais.</p>
   </section>
 
   <section id="porcoes">
     <img class="pic" src="img/porcao.jpg" alt="Carne fatiada com batata frita em prato branco">
     <h2>PORÇÕES</h2>
     <div id="porcoesList"></div>
-    <p class="note">Acompanham molho caseiro. Cebola é opcional. Meia porção: 70% do valor.</p>
+    <p class="note y">Acompanham molho caseiro. Cebola é opcional. Meia porção: 70% do valor.</p>
   </section>
 
   <section id="sucos">
@@ -148,17 +148,17 @@ footer p{margin:6px 0 0;font-size:14px;color:var(--soft)}
   ];
   // preços na ordem dos bifes acima: [comum, frango/lombo, picanha, artesanal, filé mignon]
   const LANCHES = [
-    ['01', 'HAMBÚRGUER', 'Pão, bife, alface, tomate, milho e batata palha', [19, 27, 28, 30, 32]],
-    ['02', 'X BURGUER', 'Pão, bife, queijo, alface, tomate, milho e batata palha', [24, 31, 32, 34, 36]],
-    ['03', 'X BACON BURGUER', 'Pão, bife, queijo, bacon, alface, tomate, milho e batata palha', [30, 36, 37, 39, 41]],
-    ['04', 'X EGG BURGUER', 'Pão, bife, queijo, ovo, alface, tomate, milho e batata palha', [27, 33, 34, 36, 38]],
-    ['05', 'EGG BURGUER', 'Pão, bife, ovo, alface, tomate, milho e batata palha', [22, 29, 30, 32, 34]],
-    ['06', 'EGG BACON BURGUER', 'Pão, bife, ovo, bacon, alface, tomate, milho e batata palha', [28, 34, 35, 37, 39]],
-    ['07', 'BACON BURGUER', 'Pão, bife, bacon, alface, tomate, milho e batata palha', [26, 32, 33, 35, 37]],
-    ['08', 'X EGG BACON BURGUER', 'Pão, bife, queijo, ovo, bacon, alface, tomate, milho e batata palha', [32, 38, 39, 41, 43]],
-    ['09', 'X TUDO', 'Pão, bife, queijo, ovo, bacon, presunto, ervilha, alface, tomate, milho e batata palha', [35, 41, 42, 44, 46]]
+    ['01', 'HAMBÚRGUER', 'Pão, bife, alface, tomate, milho e batata palha', [19, 27, 28, 30, 38]],
+    ['02', 'X BURGUER', 'Pão, bife, queijo, alface, tomate, milho e batata palha', [24, 31, 32, 34, 42]],
+    ['03', 'X BACON BURGUER', 'Pão, bife, queijo, bacon, alface, tomate, milho e batata palha', [30, 36, 37, 39, 47]],
+    ['04', 'X EGG BURGUER', 'Pão, bife, queijo, ovo, alface, tomate, milho e batata palha', [27, 33, 34, 36, 44]],
+    ['05', 'EGG BURGUER', 'Pão, bife, ovo, alface, tomate, milho e batata palha', [22, 29, 30, 32, 40]],
+    ['06', 'EGG BACON BURGUER', 'Pão, bife, ovo, bacon, alface, tomate, milho e batata palha', [28, 34, 35, 37, 45]],
+    ['07', 'BACON BURGUER', 'Pão, bife, bacon, alface, tomate, milho e batata palha', [26, 32, 33, 35, 43]],
+    ['08', 'X EGG BACON BURGUER', 'Pão, bife, queijo, ovo, bacon, alface, tomate, milho e batata palha', [32, 38, 39, 41, 49]],
+    ['09', 'X TUDO', 'Pão, bife, queijo, ovo, bacon, presunto, ervilha, alface, tomate, milho e batata palha', [35, 41, 42, 44, 52]]
   ];
-  const ADICIONAIS = [['Bife comum', 4], ['Ovo', 4], ['Presunto', 4], ['Maionese da casa', 4], ['Banana / abacaxi', 5], ['Mussarela', 7], ['Cheddar cremoso', 7], ['Bacon', 9], ['Frango desfiado', 9], ['Filé de lombo', 9], ['Bife artesanal', 14], ['Filé mignon', 19]];
+  const ADICIONAIS = [['Bife comum', 4], ['Ovo', 4], ['Presunto', 4], ['Maionese da casa', 4], ['Banana / abacaxi', 5], ['Mussarela', 7], ['Cheddar cremoso', 7], ['Bacon', 9], ['Frango desfiado', 9], ['Filé de lombo', 9], ['Bife artesanal', 14], ['Filé mignon', 22]];
   const HOTDOGS = [['Hot dog simples', 'Pão, duas salsichas e molho quente', 16], ['Hot dog especial', 'Pão, duas salsichas, molho quente, ervilha, milho e parmesão ralado', 20]];
   const JANTINHAS = [['Boi', 35, 43], ['Frango', 32, 38], ['Porco', 32, 38], ['Coração', 33, 39], ['Linguiça', 33, 39]];
   const MACARROES = [['Bacon', '', 29, 36], ['Frango desfiado', '', 29, 36], ['Calabresa', '', 29, 36], ['Bolonhesa', '', 35, 40], ['Pitz', 'Bacon, frango e calabresa', 35, 40]];
@@ -178,7 +178,7 @@ footer p{margin:6px 0 0;font-size:14px;color:var(--soft)}
     ['Frutas · Maracujá · Morango', [13, 14.5, 16, 17]],
     ['Amora · Coco', [14, 15.5, 17, 18]]
   ];
-  const BEBIDAS = [['Cerveja garrafa', 'a partir de', 13], ['Cerveja latão', 'a partir de', 9], ['Refrigerante 2 litros', '', 18], ['Refrigerante 1 litro', '', 13], ['Refrigerante 600 ml', '', 10], ['Refrigerante lata', '', 8], ['Refrigerante KS', '', 7], ['Refrigerante 200 ml', '', 4], ['Suco lata', '', 8], ['H2O', '', 8], ['Água com gás', '', 5], ['Água mineral', '', 4.5]];
+  const BEBIDAS = [['Cerveja garrafa', 'a partir de', 12], ['Cerveja latão', 'a partir de', 9], ['Refrigerante 2 litros', '', 18], ['Refrigerante 1 litro', '', 13], ['Refrigerante 600 ml', '', 10], ['Refrigerante lata', '', 8], ['Refrigerante KS', '', 7], ['Refrigerante 200 ml', '', 4], ['Suco lata', '', 8], ['H2O', '', 8], ['Água com gás', '', 5], ['Água mineral', '', 4.5]];
   // ===== fim dos preços =====
 
   const $ = (id) => document.getElementById(id);
@@ -208,7 +208,7 @@ footer p{margin:6px 0 0;font-size:14px;color:var(--soft)}
   $('adds').innerHTML = ADICIONAIS.map(([n, v]) => `<div><span>${n}</span><b>${v.toFixed(2).replace('.', ',')}</b></div>`).join('');
   $('hotdogs').innerHTML = HOTDOGS.map(([n, d, v]) => row(n, d, brl(v))).join('');
   $('jantinhas').innerHTML = JANTINHAS.map(([n, m, g]) => `<div class="grid3"><span>${n}</span><span>${m.toFixed(2).replace('.', ',')}</span><span>${g.toFixed(2).replace('.', ',')}</span></div>`).join('');
-  $('macarroes').innerHTML = MACARROES.map(([n, s, p, g]) => `<div class="grid3"><span><b style="font-weight:600">${n}</b>${s ? `<br><small style="color:var(--mute)">${s}</small>` : ''}</span><span>${p.toFixed(2).replace('.', ',')}</span><span>${g.toFixed(2).replace('.', ',')}</span></div>`).join('');
+  $('macarroes').innerHTML = MACARROES.map(([n, s, p, g]) => `<div class="grid3"><span><b style="font-weight:600">${n}</b>${s ? `<br><small style="color:var(--y)">${s}</small>` : ''}</span><span>${p.toFixed(2).replace('.', ',')}</span><span>${g.toFixed(2).replace('.', ',')}</span></div>`).join('');
   $('porcoesList').innerHTML = PORCOES.map(([n, d, v]) => row(n, d, brl(v))).join('');
   $('bebidasList').innerHTML = BEBIDAS.map(([n, note, v]) => row(n + (note ? ` <span style="font-size:12px;color:var(--mute);font-weight:500">${note}</span>` : ''), '', brl(v))).join('');
 }
