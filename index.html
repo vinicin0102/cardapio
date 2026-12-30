@@ -52,8 +52,6 @@ section h2{font-size:36px}
 .adds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px;font-size:14px}
 .adds div{display:flex;justify-content:space-between;gap:8px}
 .adds b{color:var(--y)}
-.banner{position:relative}
-.banner span{position:absolute;left:12px;bottom:28px;background:var(--bg);color:var(--y);font-size:12px;font-weight:800;padding:6px 11px;border-radius:999px;text-transform:uppercase}
 footer{padding:32px 16px 48px;text-align:center}
 footer h2{font-size:28px;color:var(--y)}
 footer p{margin:6px 0 0;font-size:14px;color:var(--soft)}
@@ -76,7 +74,7 @@ footer p{margin:6px 0 0;font-size:14px;color:var(--soft)}
 <main class="wrap">
   <section id="lanches">
     <h2>LANCHES</h2>
-    <div class="banner" style="margin-top:14px"><img id="bifeImg" class="pic" src="img/burger-comum.jpg" alt="Hambúrguer com queijo, alface e tomate"><span id="bifeTag">Bife comum</span></div>
+    <div style="margin-top:14px"><img class="pic" src="img/burger-comum.jpg" alt="Hambúrguer com queijo, alface e tomate"></div>
     <p class="label" id="bifeLbl">Escolha o bife</p>
     <div class="pills" id="bifes" role="group" aria-labelledby="bifeLbl"></div>
     <div id="lanchesList" style="margin-top:12px"></div>
@@ -139,13 +137,7 @@ footer p{margin:6px 0 0;font-size:14px;color:var(--soft)}
 <script>
 {
   // ===== PREÇOS: edite aqui =====
-  const BIFES = [
-    { nome: 'Comum', img: 'img/burger-comum.jpg', alt: 'Hambúrguer com queijo, alface e tomate' },
-    { nome: 'Frango ou lombo', img: 'img/burger-frango.jpg', alt: 'Sanduíche de frango desfiado com molho' },
-    { nome: 'Picanha', img: 'img/picanha.jpg', alt: 'Picanha grelhada fatiada sobre tábua' },
-    { nome: 'Artesanal 140 g', img: 'img/burger-artesanal.jpg', alt: 'Hambúrguer artesanal duplo com queijo derretido' },
-    { nome: 'Filé mignon', img: 'img/burger-mignon.jpg', alt: 'Hambúrguer alto com carnes, queijo e presunto' }
-  ];
+  const BIFES = ['Comum', 'Frango ou lombo', 'Picanha', 'Artesanal 140 g', 'Filé mignon'];
   // preços na ordem dos bifes acima: [comum, frango/lombo, picanha, artesanal, filé mignon]
   const LANCHES = [
     ['01', 'HAMBÚRGUER', 'Pão, bife, alface, tomate, milho e batata palha', [19, 27, 28, 30, 38]],
@@ -192,10 +184,7 @@ footer p{margin:6px 0 0;font-size:14px;color:var(--soft)}
   };
 
   const drawLanches = () => {
-    const b = BIFES[bife];
-    $('bifeImg').src = b.img; $('bifeImg').alt = b.alt;
-    $('bifeTag').textContent = 'Bife: ' + b.nome;
-    pills($('bifes'), BIFES.map((x) => x.nome), bife, (i) => { bife = i; drawLanches(); });
+    pills($('bifes'), BIFES, bife, (i) => { bife = i; drawLanches(); });
     $('lanchesList').innerHTML = LANCHES.map(([n, nm, d, p]) => row(nm, d, brl(p[bife]), n, true)).join('');
   };
   const drawSucos = () => {
